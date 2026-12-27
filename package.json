@@ -1,0 +1,6 @@
+{
+  "name": "himanshu-card",
+  "version": "1.0.0",
+  "description": "My business card in the terminal. It also shows how it got there.",
+  "bin": "index.js"
+}
