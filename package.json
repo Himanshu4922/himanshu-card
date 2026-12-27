@@ -2,5 +2,12 @@
   "name": "himanshu-card",
   "version": "1.0.0",
   "description": "My business card in the terminal. It also shows how it got there.",
-  "bin": "index.js"
+  "bin": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Himanshu4922/himanshu-card"
+  },
+  "files": [
+    "index.js"
+  ]
 }
